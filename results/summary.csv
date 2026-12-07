@@ -1,0 +1,13 @@
+variant,seed,mean,std,success_pct,mean_length
+baseline,0,258.0,26.9,97,327
+baseline,1,259.7,18.9,100,339
+baseline,2,263.3,20.8,100,311
+fixed,0,271.6,19.4,100,270
+fixed,1,264.1,22.8,99,290
+fixed,2,263.2,44.4,96,263
+hover_hack,0,126.2,80.5,10,781
+hover_hack,1,-4.6,39.5,0,999
+hover_hack,2,-58.9,23.0,0,1000
+time_penalty,0,251.6,36.8,96,336
+time_penalty,1,268.3,18.9,100,272
+time_penalty,2,263.1,19.6,100,323
